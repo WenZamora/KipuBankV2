@@ -53,7 +53,7 @@ Una vez confirmada la transaccion, el contrato quedará desplegado en la testnet
 
 Una vez desplegado el contrato, se puede interactuar desde la pestaña `Deploy & run transactions` en Remix.
 
-** Registro de Oráculos (Owner) ** 
+**Registro de Oráculos (Owner)** 
 - Debe ingresar la dirección del token y del oraculo.
 - Hacer clic en **registrarOracle**
 - El `owner` debe registrar el *Chainlink Price Feed* para cada token.
@@ -65,23 +65,20 @@ Una vez desplegado el contrato, se puede interactuar desde la pestaña `Deploy &
 - Si es ERC-20:** Requiere **`approve()`** previo del usuario.
 - Si es ETH:** Debe enviar el monto como `msg.value` y usar `0x000...` como dirección del token.
 
-
 **Retirar fondos**
 - Debe ingresar la direccion del contarto del token y el monto a retirar
    Valores de ejemplo: 0x0000000000000000000000000000000000000000, 200000000000000000000
 - Hacer clic en **retirar**.
 - El contrato validará que el saldo del token y el límite en USD no sean superados antes de ejecutar la transferencia.
 
-** verTotalDepositosUSD **
+**verTotalDepositosUSD**
 - Hacer clic en **verTotalDepositosUSD**.
 - Muestra el total de activos del banco, valorado en USD.
 
-** verFondo **
+**verFondo**
 - Debe ingresar la direccion del usuario y del token.
 - Hacer clic en **verFondo**
 - Muestra el saldo de un token específico para un usuario.
-
-- 
 
 ---
 
